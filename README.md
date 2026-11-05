@@ -97,7 +97,7 @@ Possuo experiência prática na criação de soluções **full-stack completas**
 <p align="center">
   <img src="https://img.shields.io/github/followers/HigorAmaral?label=Seguidores&style=for-the-badge&logo=github&labelColor=161b22&color=0969da" alt="Seguidores" />
   <img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es-700%2B-2ea44f?style=for-the-badge&logo=github&labelColor=161b22" alt="Contribuições" />
-  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-40%2B-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Repositórios" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-20%2B-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Repositórios" />
   <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-success?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22" alt="Status" />
 </p>
 
