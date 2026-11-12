@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Graduando em Bacharelado em Sistemas de Informação</b> • <i>Instituto Federal Catarinense (IFC)</i>
+  <b>Graduando em Bacharelado em Sistemas de Informação</b> • <i>Instituto Federal Catarinense (IFC — Campus Araquari)</i>
 </p>
 
 <p align="center">
@@ -33,10 +33,10 @@
 
 Sou desenvolvedor de software graduando em **Sistemas de Informação** e formado como **Técnico em Informática para Internet Integrado** pelo **Instituto Federal Catarinense (IFC — Campus Araquari)**.
 
-Possuo experiência prática na criação de soluções **full-stack completas**:
-- **Back-end:** Desenvolvimento de aplicações corporativas e APIs REST robustas com **Next.js (App Router & Server Actions)**, **Python & Django**, integração com bancos relacionais (**PostgreSQL / Neon Serverless**, **Prisma ORM**), regras de negócio estruturadas e documentação padronizada com **OpenAPI/Swagger**.
-- **Front-end & Mobile:** Construção de interfaces web modernas, reativas e responsivas com **React 19, Next.js e Vue.js**, além de aplicações cross-platform utilizando **Flutter (Dart)** com foco em acessibilidade e padrões Material Design 3.
-- **Boas Práticas & DevOps:** Cultura de testes automatizados, defesa cibernética multicamadas (WAF, Anti-Brute Force), pipelines de **CI/CD no GitHub Actions**, conteinerização com **Docker** e deploys contínuos em nuvem (**Vercel / Render / AWS**).
+Possuo experiência prática na criação de soluções **full-stack e mobile completas**:
+- **Back-end:** Desenvolvimento de aplicações corporativas e APIs REST robustas com **Next.js (App Router & Server Actions)**, **Python, Django & Django REST Framework**, integração com bancos relacionais (**PostgreSQL / Neon Serverless**, **Prisma ORM**), regras de negócio estruturadas e documentação padronizada com **OpenAPI/Swagger**.
+- **Front-end & Mobile:** Construção de interfaces web modernas, reativas e responsivas com **React 19, Next.js 16 e Vue 3 (Vuetify/Pinia)**, além de aplicativos multiplataforma utilizando **Flutter (Dart)** com foco em acessibilidade e padrões **Material Design 3**.
+- **Boas Práticas & DevOps:** Cultura de testes automatizados, defesa cibernética multicamadas (WAF, Anti-Brute Force) e conformidade com a **LGPD**, pipelines de **CI/CD no GitHub Actions**, conteinerização com **Docker** e deploys contínuos em nuvem (**Vercel / Render / Dokku / AWS**).
 
 ---
 
@@ -44,17 +44,35 @@ Possuo experiência prática na criação de soluções **full-stack completas**
 
 <table>
   <tr>
-    <td colspan="2" width="100%" valign="top">
-      <h3 align="left">🏢 GestãoPro — Sistema Integrado de Gestão Empresarial (ERP & CRM)</h3>
+    <td width="50%" valign="top">
+      <h3 align="left">🏢 GestãoPro — ERP & CRM Corporativo</h3>
       <p align="left">
-        Sistema ERP corporativo completo para gestão integrada com <b>22 módulos</b>: PDV ágil com atalhos de teclado (F2/F4) e leitor de código de barras, Ordens de Serviço com laudo técnico e link público com Pix dinâmico (EMVCo), Estoque com endereçamento WMS, Compras e conferência cega no recebimento, Conciliação Bancária OFX automatizada, emissão de NF-e e NFC-e com DANFE/XML, PCP fabril (BOM), Folha de Pagamento com Ponto Eletrônico REP (Portaria 671 MTE) e autoatendimento LGPD no Portal do Colaborador. Conta com arquitetura de segurança multicamadas com WAF, Anti-Brute Force e trilha de auditoria forense.
+        Sistema completo de gerenciamento empresarial (ERP & CRM) com <b>22 módulos integrados</b>: Dashboard executivo, Vendas & PDV ágil, Funil de Vendas (CRM), Ordens de Serviço com Pix dinâmico, Estoque (WMS), Financeiro, Conciliação Bancária OFX, emissão fiscal (NF-e/NFC-e), PCP fabril, Folha/Ponto Eletrônico e Portal do Colaborador em conformidade com a LGPD, com trilha de auditoria forense.
       </p>
       <p align="left">
-        <b>Tecnologias:</b> Next.js 16 (App Router & Server Actions), React 19, TypeScript 6, PostgreSQL (Neon Serverless), Prisma ORM 6, Tailwind/CSS Custom, Lucide Icons, PWA Ready.
+        <b>Tecnologias:</b> Next.js 16 (App Router & Server Actions), React 19, TypeScript, Prisma ORM 6, PostgreSQL (Neon Serverless), PWA Ready.
       </p>
       <p align="left">
-        📁 <a href="https://github.com/HigorAmaral/gestao-empresa"><b>Ver Repositório no GitHub</b></a> • 
-        📖 <a href="https://github.com/HigorAmaral/gestao-empresa/blob/main/docs/MANUAL_DO_SISTEMA.md"><b>Manual Operacional Completo</b></a>
+        🔗 <a href="https://gestao-empresa-one.vercel.app"><b>Acessar Sistema no Ar</b></a><br/>
+        📁 <a href="https://github.com/HigorAmaral/gestao-empresa"><b>Repositório no GitHub</b></a> •
+        📖 <a href="https://github.com/HigorAmaral/gestao-empresa/blob/main/docs/MANUAL_DO_SISTEMA.md"><b>Manual Operacional</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">🦘 Marsupi — Copiloto Pedagógico Inclusivo</h3>
+      <p align="left">
+        Plataforma web e mobile criada no <b>Hackathon Fábrica de Software 2026 (IFC Araquari)</b> para apoiar professoras do 1º ano do Ensino Fundamental. Automatiza a leitura da chamada por foto (OCR), adapta atividades por habilidade (BNCC) com IA e gera relatórios pedagógicos — sem diagnóstico clínico e com foco na LGPD (dados anonimizados e consentimento dos responsáveis por código único).
+      </p>
+      <p align="left">
+        <b>Tecnologias:</b> Python, Django REST Framework, JWT, Google Gemini, Celery, Vue 3, Vuetify 4, TypeScript, Flutter, Dokku.
+      </p>
+      <p align="left">
+        🔗 <a href="https://delta.fabricadesoftware.ifc.edu.br/"><b>Acessar Sistema no Ar</b></a> •
+        📄 <a href="https://api.delta.fabricadesoftware.ifc.edu.br/api/docs/"><b>API (Swagger)</b></a><br/>
+        📁 <a href="https://github.com/Hackathon-Fabrica-2k26"><b>Organização</b></a> •
+        <a href="https://github.com/Hackathon-Fabrica-2k26/Marsupi_Frontend"><b>Frontend</b></a> •
+        <a href="https://github.com/Hackathon-Fabrica-2k26/Marsupi_Backend"><b>Backend</b></a> •
+        <a href="https://github.com/Hackathon-Fabrica-2k26/Marsupi_Mobile"><b>Mobile</b></a>
       </p>
     </td>
   </tr>
@@ -62,26 +80,28 @@ Possuo experiência prática na criação de soluções **full-stack completas**
     <td width="50%" valign="top">
       <h3 align="left">🌐 Portfólio Pessoal & API REST</h3>
       <p align="left">
-        Aplicação full-stack em produção reunindo catálogo de projetos, artigos científicos, mural de recados interativo e documentação interativa de API.
+        Aplicação full-stack em produção que reúne catálogo de projetos de software, artigos científicos (BSI/IFC), mural de recados interativo e documentação interativa de API REST, com foco em performance, acessibilidade, internacionalização (i18n) e pipeline CI/CD automatizado.
       </p>
       <p align="left">
-        <b>Tecnologias:</b> Python 3.12, Django 6, PostgreSQL, Swagger/OpenAPI 3.0, WhiteNoise, Docker, CI/CD GitHub Actions (24 testes unitários automatizados).
+        <b>Tecnologias:</b> Python 3.12+, Django 6, PostgreSQL, Swagger/OpenAPI 3.0, WhiteNoise, Gunicorn, Docker, GitHub Actions.
       </p>
       <p align="left">
-        🔗 <a href="https://portfolio-higor.onrender.com"><b>Acessar Demonstração ao Vivo</b></a><br/>
-        📁 <a href="https://github.com/HigorAmaral/portfolio-higor"><b>Ver Repositório no GitHub</b></a>
+        🔗 <a href="https://portfolio-higor.onrender.com"><b>Acessar Sistema no Ar</b></a> •
+        📄 <a href="https://portfolio-higor.onrender.com/api/docs/"><b>Swagger UI</b></a><br/>
+        📁 <a href="https://github.com/HigorAmaral/portfolio-higor"><b>Repositório no GitHub</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3 align="left">📱 Template Mobile (Flutter Material 3)</h3>
       <p align="left">
-        Template base arquitetural para criação rápida de aplicativos multiplataforma (Android/iOS/Web), estruturado com boas práticas de UI e Material 3.
+        Template arquitetural e aplicativo mobile multiplataforma (Android/iOS) em <b>Flutter & Dart</b> seguindo as diretrizes do <b>Google Material Design 3</b>. Estruturado com modelagem de dados limpa, autenticação segura em duas etapas (JWT + OTP), envio de mídia/arquivos e integração direta com API REST (utilizado como base no ecossistema Marsupi).
       </p>
       <p align="left">
-        <b>Tecnologias:</b> Flutter, Dart, Material Design 3, Componentização Modular.
+        <b>Tecnologias:</b> Flutter, Dart, Material Design 3, Integração REST/JWT, Testes Unitários e de Widgets.
       </p>
       <p align="left">
-        📁 <a href="https://github.com/HigorAmaral/Mobile_template"><b>Ver Repositório no GitHub</b></a>
+        📁 <a href="https://github.com/HigorAmaral/Mobile_template"><b>Repositório no GitHub</b></a><br/>
+        <sub>📦 <i>Aplicação mobile nativa (Android/iOS) — execução local via Flutter ou geração de APK.</i></sub>
       </p>
     </td>
   </tr>
@@ -100,10 +120,10 @@ Possuo experiência prática na criação de soluções **full-stack completas**
 | Categoria | Competências & Ferramentas |
 | :--- | :--- |
 | **Linguagens** | TypeScript, JavaScript (ES6+), Python, Dart, Shell Script (Bash), SQL |
-| **Back-end & APIs** | Next.js (Server Actions / Route Handlers), Django, Django REST Framework, Prisma ORM, OpenAPI / Swagger UI |
-| **Front-end & Mobile** | React 19, Next.js 16, Vue.js, HTML5 semântico, CSS3 (Design Tokens, Dark/Light mode), Flutter |
+| **Back-end & APIs** | Next.js (Server Actions / Route Handlers), Django, Django REST Framework, Prisma ORM, OpenAPI / Swagger UI, Celery |
+| **Front-end & Mobile** | React 19, Next.js 16, Vue 3 (Vuetify, Pinia), HTML5 semântico, CSS3 (Design Tokens, Dark/Light mode), Flutter (Material 3) |
 | **Banco de Dados** | PostgreSQL (Neon Serverless), SQLite |
-| **DevOps & Ferramentas** | Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Vercel, Render, VS Code |
+| **DevOps & Ferramentas** | Git, GitHub, GitHub Actions (CI/CD), Docker, Dokku, Linux, Vercel, Render, VS Code |
 
 ---
 
@@ -112,7 +132,7 @@ Possuo experiência prática na criação de soluções **full-stack completas**
 <p align="center">
   <img src="https://img.shields.io/github/followers/HigorAmaral?label=Seguidores&style=for-the-badge&logo=github&labelColor=161b22&color=0969da" alt="Seguidores" />
   <img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es-700%2B-2ea44f?style=for-the-badge&logo=github&labelColor=161b22" alt="Contribuições" />
-  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-20%2B-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Repositórios" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-22-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Repositórios" />
   <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-success?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22" alt="Status" />
 </p>
 
