@@ -3,7 +3,7 @@
 # Olá, eu sou Higor do Amaral Fritz 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+de+Software;Full-Stack+Developer+%7C+Python+%26+Django;Frontend+%26+Mobile+%7C+Vue.js+%26+Flutter;Construindo+aplica%C3%A7%C3%B5es+escal%C3%A1veis+e+eficientes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+de+Software;Full-Stack+Developer+%7C+Next.js%2C+React+%26+Django;Frontend+%26+Mobile+%7C+TypeScript%2C+Vue+%26+Flutter;Construindo+aplica%C3%A7%C3%B5es+escal%C3%A1veis+e+eficientes" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -34,15 +34,30 @@
 Sou desenvolvedor de software graduando em **Sistemas de Informação** e formado como **Técnico em Informática para Internet Integrado** pelo **Instituto Federal Catarinense (IFC — Campus Araquari)**.
 
 Possuo experiência prática na criação de soluções **full-stack completas**:
-- **Back-end:** Desenvolvimento de APIs REST robustas e performáticas com **Python & Django**, integração com bancos relacionais (**PostgreSQL**), regras de negócio estruturadas e documentação padronizada com **OpenAPI/Swagger**.
-- **Front-end & Mobile:** Construção de interfaces web modernas e reativas com **Vue.js e JavaScript**, além de aplicações cross-platform utilizando **Flutter (Dart)** com foco em acessibilidade e padrões Material Design 3.
-- **Boas Práticas & DevOps:** Cultura de testes automatizados (unitários e de integração), pipelines de **CI/CD no GitHub Actions**, conteinerização com **Docker** e deploys contínuos em nuvem (**Render / AWS**).
+- **Back-end:** Desenvolvimento de aplicações corporativas e APIs REST robustas com **Next.js (App Router & Server Actions)**, **Python & Django**, integração com bancos relacionais (**PostgreSQL / Neon Serverless**, **Prisma ORM**), regras de negócio estruturadas e documentação padronizada com **OpenAPI/Swagger**.
+- **Front-end & Mobile:** Construção de interfaces web modernas, reativas e responsivas com **React 19, Next.js e Vue.js**, além de aplicações cross-platform utilizando **Flutter (Dart)** com foco em acessibilidade e padrões Material Design 3.
+- **Boas Práticas & DevOps:** Cultura de testes automatizados, defesa cibernética multicamadas (WAF, Anti-Brute Force), pipelines de **CI/CD no GitHub Actions**, conteinerização com **Docker** e deploys contínuos em nuvem (**Vercel / Render / AWS**).
 
 ---
 
 ### 🚀 Projetos em Destaque
 
 <table>
+  <tr>
+    <td colspan="2" width="100%" valign="top">
+      <h3 align="left">🏢 GestãoPro — Sistema Integrado de Gestão Empresarial (ERP & CRM)</h3>
+      <p align="left">
+        Sistema ERP corporativo completo para gestão integrada com <b>22 módulos</b>: PDV ágil com atalhos de teclado (F2/F4) e leitor de código de barras, Ordens de Serviço com laudo técnico e link público com Pix dinâmico (EMVCo), Estoque com endereçamento WMS, Compras e conferência cega no recebimento, Conciliação Bancária OFX automatizada, emissão de NF-e e NFC-e com DANFE/XML, PCP fabril (BOM), Folha de Pagamento com Ponto Eletrônico REP (Portaria 671 MTE) e autoatendimento LGPD no Portal do Colaborador. Conta com arquitetura de segurança multicamadas com WAF, Anti-Brute Force e trilha de auditoria forense.
+      </p>
+      <p align="left">
+        <b>Tecnologias:</b> Next.js 16 (App Router & Server Actions), React 19, TypeScript 6, PostgreSQL (Neon Serverless), Prisma ORM 6, Tailwind/CSS Custom, Lucide Icons, PWA Ready.
+      </p>
+      <p align="left">
+        📁 <a href="https://github.com/HigorAmaral/gestao-empresa"><b>Ver Repositório no GitHub</b></a> • 
+        📖 <a href="https://github.com/HigorAmaral/gestao-empresa/blob/main/docs/MANUAL_DO_SISTEMA.md"><b>Manual Operacional Completo</b></a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="left">🌐 Portfólio Pessoal & API REST</h3>
@@ -77,18 +92,18 @@ Possuo experiência prática na criação de soluções **full-stack completas**
 ### 🛠️ Tecnologias & Competências
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,vue,js,ts,flutter,dart,postgres,docker,linux,bash,git,github,vscode" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,python,django,vue,flutter,postgres,prisma,docker,linux,bash,git,github" alt="Skills" />
 </div>
 
 <br/>
 
 | Categoria | Competências & Ferramentas |
 | :--- | :--- |
-| **Linguagens** | Python, JavaScript (ES6+), TypeScript, Dart, Shell Script (Bash), SQL |
-| **Back-end & APIs** | Django, Django REST Framework, OpenAPI / Swagger UI, Gunicorn |
-| **Front-end & Mobile** | Vue.js, HTML5 semântico, CSS3 (Design Tokens, Dark/Light mode), Flutter |
-| **Banco de Dados** | PostgreSQL, SQLite |
-| **DevOps & Ferramentas** | Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Render, VS Code |
+| **Linguagens** | TypeScript, JavaScript (ES6+), Python, Dart, Shell Script (Bash), SQL |
+| **Back-end & APIs** | Next.js (Server Actions / Route Handlers), Django, Django REST Framework, Prisma ORM, OpenAPI / Swagger UI |
+| **Front-end & Mobile** | React 19, Next.js 16, Vue.js, HTML5 semântico, CSS3 (Design Tokens, Dark/Light mode), Flutter |
+| **Banco de Dados** | PostgreSQL (Neon Serverless), SQLite |
+| **DevOps & Ferramentas** | Git, GitHub, GitHub Actions (CI/CD), Docker, Linux, Vercel, Render, VS Code |
 
 ---
 
