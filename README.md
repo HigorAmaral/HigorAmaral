@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-higor.onrender.com">
-    <img src="https://img.shields.io/badge/Portfólio%20Oficial-portfolio--higor.onrender.com-00DC82?style=for-the-badge&logo=render&logoColor=white" alt="Portfólio Oficial" />
+  <a href="https://portfolio-higor-livid.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfólio%20Oficial-portfolio--higor--livid.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio Oficial" />
   </a>
   <a href="https://www.linkedin.com/in/higor-do-amaral-fritz-727869298">
     <img src="https://img.shields.io/badge/LinkedIn-Higor%20Fritz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -78,16 +78,16 @@ Possuo experiência prática na criação de soluções **full-stack e mobile co
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="left">🌐 Portfólio Pessoal & API REST</h3>
+      <h3 align="left">🌐 Portfólio Pessoal & API Serverless</h3>
       <p align="left">
-        Aplicação full-stack em produção que reúne catálogo de projetos de software, artigos científicos (BSI/IFC), mural de recados interativo e documentação interativa de API REST, com foco em performance, acessibilidade, internacionalização (i18n) e pipeline CI/CD automatizado.
+        Aplicação full-stack bilíngue (PT/EN) em produção na Vercel que reúne catálogo de projetos com previews reais, estudos de caso com deep link, mural de recados interativo e API REST serverless documentada em OpenAPI 3.0.
       </p>
       <p align="left">
-        <b>Tecnologias:</b> Python 3.12+, Django 6, PostgreSQL, Swagger/OpenAPI 3.0, WhiteNoise, Gunicorn, Docker, GitHub Actions.
+        <b>Tecnologias:</b> React 19, Vite, TypeScript, Tailwind CSS v4, Framer Motion, Vercel Functions (api/), PostgreSQL (Neon).
       </p>
       <p align="left">
-        🔗 <a href="https://portfolio-higor.onrender.com"><b>Acessar Sistema no Ar</b></a> •
-        📄 <a href="https://portfolio-higor.onrender.com/api/docs/"><b>Swagger UI</b></a><br/>
+        🔗 <a href="https://portfolio-higor-livid.vercel.app/"><b>Acessar Sistema no Ar</b></a> •
+        📄 <a href="https://portfolio-higor-livid.vercel.app/api/openapi"><b>OpenAPI 3.0</b></a><br/>
         📁 <a href="https://github.com/HigorAmaral/portfolio-higor"><b>Repositório no GitHub</b></a>
       </p>
     </td>
@@ -157,7 +157,7 @@ Possuo experiência prática na criação de soluções **full-stack e mobile co
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/higor-do-amaral-fritz-727869298)
-[![Portfólio](https://img.shields.io/badge/Portfólio%20Web-00DC82?style=for-the-badge&logo=render&logoColor=white)](https://portfolio-higor.onrender.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio%20Web-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-higor-livid.vercel.app/)
 [![E-mail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amarahigor@gmail.com)
 [![Lattes](https://img.shields.io/badge/Currículo%20Lattes-003366?style=for-the-badge)](http://lattes.cnpq.br/8038071079841565)
 
