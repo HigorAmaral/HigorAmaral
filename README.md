@@ -92,16 +92,43 @@ Possuo experiência prática na criação de soluções **full-stack e mobile co
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="left">📱 Template Mobile (Flutter Material 3)</h3>
+      <h3 align="left">☕ Forno & Mesa — Gestão para Food Service</h3>
       <p align="left">
-        Template arquitetural e aplicativo mobile multiplataforma (Android/iOS) em <b>Flutter & Dart</b> seguindo as diretrizes do <b>Google Material Design 3</b>. Estruturado com modelagem de dados limpa, autenticação segura em duas etapas (JWT + OTP), envio de mídia/arquivos e integração direta com API REST (utilizado como base no ecossistema Marsupi).
+        Sistema completo de gestão para Cafeteria, Padaria, Confeitaria e Restaurante com PDV ágil, Cardápio QR isolado por mesa, KDS (Kitchen Display System), programa de fidelidade e controle financeiro/DRE.
       </p>
       <p align="left">
-        <b>Tecnologias:</b> Flutter, Dart, Material Design 3, Integração REST/JWT, Testes Unitários e de Widgets.
+        <b>Tecnologias:</b> Next.js 16, TypeScript, Prisma ORM, PostgreSQL, Tailwind CSS.
       </p>
       <p align="left">
-        📁 <a href="https://github.com/HigorAmaral/Mobile_template"><b>Repositório no GitHub</b></a><br/>
-        <sub>📦 <i>Aplicação mobile nativa (Android/iOS) — execução local via Flutter ou geração de APK.</i></sub>
+        🔗 <a href="https://forno-e-mesa.vercel.app"><b>Acessar Sistema no Ar</b></a><br/>
+        📁 <a href="https://github.com/HigorAmaral/forno-e-mesa"><b>Repositório no GitHub</b></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="left">🎯 HAF — Monitor de Vagas & Estúdio ATS</h3>
+      <p align="left">
+        Portal inteligente de busca, filtragem e acompanhamento de vagas com varredura simultânea em 136 fontes (Gupy, Greenhouse, Lever, Ashby, entre outras), estúdio de currículo ATS, funil Kanban e alertas instantâneos via Telegram e E-mail.
+      </p>
+      <p align="left">
+        <b>Tecnologias:</b> Next.js 16, React 19, TypeScript, Tailwind CSS 4, PostgreSQL (Neon Serverless), PWA.
+      </p>
+      <p align="left">
+        🔗 <a href="https://haf-two.vercel.app"><b>Acessar Sistema no Ar</b></a><br/>
+        📁 <a href="https://github.com/HigorAmaral/HAF"><b>Repositório no GitHub</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="left">🔍 ProcessLens — Análise de Processos com IA</h3>
+      <p align="left">
+        Plataforma de análise inteligente de processos e documentos com IA generativa, combinando extração estruturada, sumarização e apoio à tomada de decisão.
+      </p>
+      <p align="left">
+        <b>Tecnologias:</b> Python, Django REST Framework, Google Gemini AI, Nuxt 3.
+      </p>
+      <p align="left">
+        📁 <a href="https://github.com/HigorAmaral/processlens"><b>Repositório no GitHub</b></a>
       </p>
     </td>
   </tr>
@@ -132,7 +159,7 @@ Possuo experiência prática na criação de soluções **full-stack e mobile co
 <p align="center">
   <img src="https://img.shields.io/github/followers/HigorAmaral?label=Seguidores&style=for-the-badge&logo=github&labelColor=161b22&color=0969da" alt="Seguidores" />
   <img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es-700%2B-2ea44f?style=for-the-badge&logo=github&labelColor=161b22" alt="Contribuições" />
-  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20P%C3%BAblicos-22-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Repositórios" />
+  <img src="https://img.shields.io/badge/Projetos%20em%20Destaque-Curadoria%20Oficial-blue?style=for-the-badge&logo=github&labelColor=161b22" alt="Curadoria" />
   <img src="https://img.shields.io/badge/Status-Aberto%20a%20Oportunidades-success?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161b22" alt="Status" />
 </p>
 
